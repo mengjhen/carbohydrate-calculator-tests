@@ -1,4 +1,4 @@
-# Veeva QA — Selenium Java (TC-01 to TC-03)
+# Veeva QA — Selenium Java
 
 This small project automates three test cases for the public [Carbohydrate Calculator](https://www.calculator.net/carbohydrate-calculator.html). It uses synthetic test data. Each test stays close to its manual test steps for easy explanation.
 
