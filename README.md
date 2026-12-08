@@ -1,4 +1,4 @@
-# Veeva QA — Selenium Java
+# Selenium Java Automation Test
 
 This project automates three checks against the public [Carbohydrate Calculator](https://www.calculator.net/carbohydrate-calculator.html). The data is synthetic, and the tests cover the default form, the Settings panel, and the unit switcher.
 
