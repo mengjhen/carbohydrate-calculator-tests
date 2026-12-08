@@ -1,12 +1,12 @@
 # Veeva QA — Selenium Java
 
-This small project automates three test cases for the public [Carbohydrate Calculator](https://www.calculator.net/carbohydrate-calculator.html). It uses synthetic test data. Each test stays close to its manual test steps for easy explanation.
+This project automates three checks against the public [Carbohydrate Calculator](https://www.calculator.net/carbohydrate-calculator.html). The data is synthetic, and the tests cover the default form, the Settings panel, and the unit switcher.
 
 ## Test cases
 
-- **TC-01:** Verify the default metric values and collapsed Settings panel.
-- **TC-02:** Expand and collapse Settings; verify the formula and Body Fat value are retained. The radio input is hidden behind a styled control, so the test waits for it to be present and checks its selected state.
-- **TC-03:** Switch between US Units, Metric Units, and Other Units. The test waits for the converter frame and its content before checking it.
+- **TC-01:** Check the default metric values and collapsed Settings panel.
+- **TC-02:** Open and close Settings, then confirm its values are retained.
+- **TC-03:** Switch between US, Metric, and Other Units and check the relevant fields.
 
 ## Requirements
 
@@ -27,13 +27,8 @@ mvn test
 ## Screenshots and reports
 
 Each test saves a browser screenshot before Chrome closes, including when an
-assertion fails. Screenshots are saved in `target/screenshots/` and named after
-the test methods. The generated HTML report embeds a thumbnail for each test
-and links to the full-size screenshot. A new run overwrites screenshots with
-the same names.
+assertion fails. Screenshots are written to `target/screenshots/` and named
+after the test method. The HTML report links to each screenshot.
 
-Run the suite with `mvn test`. The custom JUnit extension writes a new
-`target/test-report-YYYYMMDD-HHmmss-SSS.html` file with the outcome of each executed test, including failures.
-The console prints the report path. Maven also writes detailed XML and text results
-to `target/surefire-reports/`. Use `mvn test` to keep prior HTML reports.
-`mvn clean test` clears the previous contents of `target/`.
+The custom JUnit extension writes a timestamped HTML report under `target/`.
+Maven also writes the standard results to `target/surefire-reports/`.
